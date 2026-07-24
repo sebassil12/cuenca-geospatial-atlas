@@ -1,0 +1,12 @@
+# Large/binary geospatial data — fetched via script, not committed
+data/raw/
+data/processed/
+
+# Jupyter / Python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+
+# QGIS project sidecar files (optional to commit the .qgz, ignore the rest)
+*.qgz~
